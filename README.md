@@ -106,6 +106,7 @@ When I'm not coding I'm behind a pair of CDJs, on a ski lift or planning the nex
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/grigorii-lukianov/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow%20%40baher228-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/baher228)
+[![Email](https://img.shields.io/badge/Email-grigorii.n.lukianov%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:grigorii.n.lukianov@gmail.com)
 
 <div align="center">
 <sub><i>"I am not a fatalist; I believe I can shape my future."</i></sub>
