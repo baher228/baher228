@@ -54,15 +54,15 @@ Also on GitHub: [grosh](https://github.com/baher228/grosh), a bank-statement ana
   </thead>
   <tbody>
     <tr>
-      <td><strong>NatWest</strong> · Software Engineering Intern, London · Jun–Aug 2026</td>
+      <td><strong>NatWest</strong> · Jun–Aug 2026 · Software Engineering Intern, London</td>
       <td>Built an AI agent for project reporting, risk signals and meeting follow-ups inside an 8-person Scrum team.</td>
     </tr>
     <tr>
-      <td><strong>ABP Technologies</strong> · Software Engineer, Dubai · Oct 2025 – Jun 2026</td>
+      <td><strong>ABP Technologies</strong> · Oct 2025 – Jun 2026 · Software Engineer, Dubai</td>
       <td>Owned the Analitika platform end to end: Android apps, dashboard, CI/CD and APK releases for 26 shops.</td>
     </tr>
     <tr>
-      <td><strong>Ardivia</strong> · Fullstack Developer Intern, London · Apr–Oct 2025</td>
+      <td><strong>Ardivia</strong> · Apr–Oct 2025 · Fullstack Developer Intern, London</td>
       <td>Next.js, NestJS, Postgres and Stripe e-commerce. Cut catalogue onboarding time by about 90% and app-server load by 52%.</td>
     </tr>
     <tr>
