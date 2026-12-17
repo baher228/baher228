@@ -48,30 +48,25 @@ Also on GitHub: [grosh](https://github.com/baher228/grosh), a bank-statement ana
 <table>
   <thead>
     <tr>
-      <th align="left" width="21%">When</th>
-      <th align="left" width="29%">Role</th>
+      <th align="left" width="44%">Role</th>
       <th align="left">Highlights</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Jun–Aug 2026</td>
-      <td><strong>NatWest</strong> · Software Engineering Intern, London</td>
+      <td><strong>NatWest</strong> · Software Engineering Intern, London · Jun–Aug 2026</td>
       <td>Built an AI agent for project reporting, risk signals and meeting follow-ups inside an 8-person Scrum team.</td>
     </tr>
     <tr>
-      <td>Oct 2025–Jun 2026</td>
-      <td><strong>ABP Technologies</strong> · Software Engineer, Dubai</td>
+      <td><strong>ABP Technologies</strong> · Software Engineer, Dubai · Oct 2025 – Jun 2026</td>
       <td>Owned the Analitika platform end to end: Android apps, dashboard, CI/CD and APK releases for 26 shops.</td>
     </tr>
     <tr>
-      <td>Apr–Oct 2025</td>
-      <td><strong>Ardivia</strong> · Fullstack Developer Intern, London</td>
+      <td><strong>Ardivia</strong> · Fullstack Developer Intern, London · Apr–Oct 2025</td>
       <td>Next.js, NestJS, Postgres and Stripe e-commerce. Cut catalogue onboarding time by about 90% and app-server load by 52%.</td>
     </tr>
     <tr>
-      <td>2025</td>
-      <td><strong>Qarabura</strong> · Co-founder, Astana</td>
+      <td><strong>Qarabura</strong> · Co-founder, Astana · 2025</td>
       <td>Fintech accounting platform. Fine-tuned Llama 3.1 8B to classify transactions; PDF bank-statement ingestion; JWT with RBAC.</td>
     </tr>
   </tbody>
