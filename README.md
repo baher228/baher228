@@ -1,5 +1,3 @@
-<img src="assets/header.png" width="100%" alt="Portrait of Grigorii Lukianov on a deep-green hexagonal cover" />
-
 # Grigorii Lukianov
 
 **Full-stack engineer · reinforcement learning & LLM research**  
